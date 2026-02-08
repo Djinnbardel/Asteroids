@@ -45,7 +45,7 @@ class Player(CircleShape):
         self.position += rotated_with_speed_vector
 
     def shoot(self):
-        shot = Shot(self.position, self.position)
+        shot = Shot(self.position.x, self.position.y)
         shot.velocity = (pygame.Vector2(0,1)).rotate(self.rotation) * PLAYER_SHOOT_SPEED
 
 
